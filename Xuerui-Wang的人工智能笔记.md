@@ -95,10 +95,18 @@
 
 
 # Naive Bayes
+### 基本原理
+- 事件之间独立；
+- 一般用于unidex 两元分类；
+- 有类cj(j=1,2)中特征fi（i=1,...,k）出现的条件概率，且有cj出现的概率p(cj),来预测，当特征fi出现，这个能分类成cj的概率是多少，最后依据大数为大原则，把具有特征fi的事件分类到c1或者c2；
+
+### 类别n>2时,extension
+- 
 
 
 # Decision Tree 决策树
-
+### package in R
+- CART是Classification And Regression Trees的缩写
 
 # Random Forest 随机森林
 
