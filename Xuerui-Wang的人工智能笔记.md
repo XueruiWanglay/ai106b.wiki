@@ -186,9 +186,9 @@
 - 所以：要不要分裂，就看 - 分裂前的叶子节点损失值，与，分裂后的叶子节点们的总损失值，比较，哪个小，就说明分/不分更好。
 - 预剪枝更容易实现和实用，因为边建立边剪，一开始就控制了参数，相当于简化了模型，更省时间
 
-### package in R
+### package in R and Python
 - 用rpart包，rpart.control来训练树，rpart.plot来画树
-
+- sklearn包
 
 ***
 # Random Forest 随机森林
