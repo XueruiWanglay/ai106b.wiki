@@ -111,19 +111,6 @@
 
 
 
-
-***
-# Random Forest 随机森林
-***
-- **随机森林不涉及剪枝**
-
-
-
-
-
-
-
-
 ***
 # Support Vector Machine 支持向量机
 ***
